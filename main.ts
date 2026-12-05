@@ -10,9 +10,9 @@ import { dirname, join } from "node:path";
 
 const forecast =
   "Call: ETH bounces to $1,450 by tomorrow's close, from $1,322 now. " +
-  "The Dec 4 flush liquidated a record $3.76B of longs and reset open interest, so the forced selling is spent; " +
-  "the $1,243 low — cheapest since Jan 2023 — was bought twice intraday. " +
-  "With shorts crowded after a 15% down day, covering into thin weekend liquidity lifts price fastest. " +
+  "The flush liquidated a record $3.76B of positions and reset open interest, so the forced selling is spent; " +
+  "the $1,243 low — cheapest since Jan 2023 — marked the day's floor. " +
+  "With sellers exhausted after a 15% down day, dip buyers into thin weekend liquidity lift price fastest. " +
   "Wrong if ETH closes a day below $1,243: that breaks the flush low and opens $1,100.";
 
 function main(): void {
